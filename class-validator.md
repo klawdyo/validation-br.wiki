@@ -57,7 +57,7 @@ export class CreateUserDto {
 }
 ```
 
-**Saiba mais**
+# Saiba mais
 
 - [NestJS](https://nestjs.com)
 - [class-validator](https://github.com/typestack/class-validator)
