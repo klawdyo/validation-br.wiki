@@ -42,7 +42,7 @@ return {
 }
 ```
 
-**Saiba mais**
+# Saiba mais
 
 - [Adonis 4](https://legacy.adonisjs.com/docs/4.1/installation)
 - [Indicative](https://indicative-v5.adonisjs.com/)
