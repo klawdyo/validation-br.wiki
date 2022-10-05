@@ -42,6 +42,6 @@ const validationSchema = yup.object().shape({
 })
 ```
 
-**Saiba mais**
+# Saiba mais
 
 - [Yup](https://github.com/jquense/yup)
