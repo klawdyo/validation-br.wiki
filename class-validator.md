@@ -1,4 +1,6 @@
-# Adiciona os decorators ao class-validator.
+# Criar validação customizada
+
+**Adiciona os decorators ao class-validator.**
 
 Crie um arquivo iscpf.decorator.ts e adicione em seu diretório de validadores, exemplo:
 `src/validators/iscpf.decorator.ts` ou em qualquer outro diretório a seu critério.
@@ -40,7 +42,9 @@ export function IsCpf(validationOptions?: ValidationOptions) {
 }
 ```
 
-# Forma de uso no DTO
+# Como usar
+
+**Forma de uso no DTO**
 
 ```ts
 import { IsCpf } from '../../validators/iscpf.decorator'
