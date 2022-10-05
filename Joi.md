@@ -1,4 +1,4 @@
-# Criando o validador customizado
+# Criar validação customizada
 
 ```js
 import { validateOrFail } from "validation-br/dist/cpf";
