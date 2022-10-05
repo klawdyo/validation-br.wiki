@@ -1,4 +1,4 @@
-# Aplica uma validação usando o Yup.
+# Criar validação customizada
 
 Crie um arquivo `validation-br.ts` em seu diretório de bibliotecas auxiliares, exemplo ´/src/lib/validation-br.ts´
 
