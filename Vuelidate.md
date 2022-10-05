@@ -1,7 +1,7 @@
 
 ```js
 // Importação
-import { validation as isCPF } from 'validation-br/dist/cpf'
+import { validate as isCPF } from 'validation-br/dist/cpf'
 
 const fnCpf = helpers.withMessage('CPF inválido', isCPF)
 
@@ -17,6 +17,6 @@ const rules = {
 }
 ```
 
-**Saiba mais**
+# Saiba mais
 
 - [Vuelidate](https://vuelidate-next.netlify.app/)
